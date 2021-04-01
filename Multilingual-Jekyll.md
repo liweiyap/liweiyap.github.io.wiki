@@ -5,6 +5,7 @@
 * https://sylvaindurand.org/making-jekyll-multilingual/
 * https://forestry.io/blog/creating-a-multilingual-blog-with-jekyll/
 * http://chocanto.me/2016/04/16/jekyll-multilingual.html
+* https://juan.pallares.me/configure-jekyll-multi-language-without-plugin/
 
 ## Code samples
 
