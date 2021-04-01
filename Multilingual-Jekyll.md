@@ -11,3 +11,7 @@
 
 * https://github.com/liaohuqiu/jekyll-multiple-languages-sample
 * https://github.com/marcanuy/jekyll-multilanguage
+
+## Questions
+
+1. How do I get the sidebar to change the language?
