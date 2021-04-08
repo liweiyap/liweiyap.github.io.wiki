@@ -16,3 +16,27 @@
 ## Questions
 
 1. How do I get the sidebar to change the language?
+
+## Attempts
+
+### Translations
+
+I tried the following:
+
+`_config.yml`:
+```
+translations:
+    projects:
+        de: 'nebenprojekte'
+    experience:
+        de: 'berufserfahrung'
+    credits:
+        de: 'quellenangaben'
+```
+
+`sidebar.html`:
+```
+<a href="../de/{{ site.t[page.langref].de }}"><img src="../assets/germany.png" height="30px"></a>
+```
+
+But it doesn't work. 🙁
