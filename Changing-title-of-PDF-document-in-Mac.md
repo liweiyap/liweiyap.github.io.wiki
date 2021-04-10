@@ -1,3 +1,3 @@
 # Changing title of PDF document in Mac
 
-* https://apple.stackexchange.com/a/274742
+* [`exiftool -Title="Li-Wei | CV" cv.pdf`](https://apple.stackexchange.com/a/274742)
