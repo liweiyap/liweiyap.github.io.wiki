@@ -1,4 +1,4 @@
 # [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/?url=https%3A%2F%2Fliweiyap.github.io%2Fprojects&tab=desktop)
 
 * v2.1.0: 94/100 for desktop
-* v2.1.0: 99/100 for desktop, 90 to 93/100 for mobile
+* v2.2.1: 99/100 for desktop, 90 to 93/100 for mobile
