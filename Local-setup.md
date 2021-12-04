@@ -24,3 +24,8 @@ echo 'export PATH="/usr/local/opt/ruby/bin:/usr/local/lib/ruby/gems/3.0.0/bin:$P
 sudo gem install bundler
 bundle install
 ```
+
+* For local testing, run:
+```
+bundle exec jekyll serve --config _config.yml,_config-dev.yml
+```
