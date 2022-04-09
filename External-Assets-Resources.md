@@ -6,4 +6,4 @@
 
 ## Link
 
-* https://www.svgrepo.com/
+* https://www.svgrepo.com/svg/304695/external-link
