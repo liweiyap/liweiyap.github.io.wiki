@@ -7,3 +7,7 @@
 ## Link
 
 * https://www.svgrepo.com/svg/304695/external-link
+
+## Email
+
+* https://www.svgrepo.com/svg/49669/email
