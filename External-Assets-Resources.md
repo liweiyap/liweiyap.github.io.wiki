@@ -11,3 +11,5 @@
 ## Email
 
 * https://www.svgrepo.com/svg/49669/email
+* https://www.svgrepo.com/svg/78635/email
+* https://www.svgrepo.com/svg/96380/closed-envelope
