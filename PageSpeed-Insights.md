@@ -2,3 +2,4 @@
 
 * v2.1.0: 94/100 for desktop
 * v2.2.1: 99/100 for desktop, 90 to 93/100 for mobile
+* v2.5.0: 96 to 99/100 for desktop, 92 to 93/100 for mobile
