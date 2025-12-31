@@ -17,6 +17,7 @@ brew install ruby
 # If you're using Zsh
 # echo 'export PATH="/usr/local/opt/ruby/bin:/usr/local/lib/ruby/gems/3.0.0/bin:$PATH"' >> ~/.zshrc
 
+# https://github.com/eventmachine/eventmachine/issues/990#issuecomment-2457585644
 brew install rbenv
 rbenv install 4.0.0
 rbenv global 4.0.0
